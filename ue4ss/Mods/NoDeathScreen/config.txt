@@ -1,0 +1,7 @@
+NoGiveUp=1
+Fearless=1
+NoRetreat=0
+DeathFade=0
+DeathScreen=1
+HideGiveUpWidget=0
+RestoreInput=1

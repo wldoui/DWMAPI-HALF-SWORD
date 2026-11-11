@@ -1,0 +1,219 @@
+v3 loaded
+config reloaded: NoGiveUp=1 Fearless=1 NoRetreat=0 DeathFade=0 DeathScreen=0 HideGiveUpWidget=0 RestoreInput=1 
+v3 loaded
+hooked Willie_BP:ReceiveTick (per-frame fix)
+hooked Willie_BP:Death
+blocked surrender on Willie_BP_DressUp_C_2147482451
+blocked surrender on Willie_BP_DressUp_C_2147482451
+blocked surrender on Willie_BP_DressUp_C_2147482451
+blocked surrender on Willie_BP_C_2147482231
+blocked surrender on Willie_BP_C_2147482011
+blocked surrender on Willie_BP_C_2147482021
+blocked surrender on Willie_BP_C_2147482031
+blocked surrender on Willie_BP_DressUp_C_2147481388
+blocked surrender on Willie_BP_DressUp_C_2147481388
+blocked surrender on Willie_BP_DressUp_C_2147481388
+hiding widget: UI_DED_C
+player Death -> window open
+config reloaded: NoGiveUp=1 Fearless=1 NoRetreat=0 DeathFade=0 DeathScreen=0 HideGiveUpWidget=0 RestoreInput=1 
+v3 loaded
+hooked Willie_BP:ReceiveTick (per-frame fix)
+hooked Willie_BP:Death
+blocked surrender on Willie_BP_DressUp_C_2147482451
+blocked surrender on Willie_BP_DressUp_C_2147482451
+blocked surrender on Willie_BP_DressUp_C_2147482451
+blocked surrender on Willie_BP_C_2147482037
+blocked surrender on Willie_BP_C_2147481722
+hiding widget: UI_DED_C
+player Death -> window open
+config reloaded: NoGiveUp=1 Fearless=1 NoRetreat=0 DeathFade=0 DeathScreen=0 HideGiveUpWidget=0 RestoreInput=1 
+v3 loaded
+hooked Willie_BP:ReceiveTick (per-frame fix)
+hooked Willie_BP:Death
+blocked surrender on Willie_BP_DressUp_C_2147482451
+blocked surrender on Willie_BP_DressUp_C_2147482451
+blocked surrender on Willie_BP_DressUp_C_2147482451
+blocked surrender on Willie_BP_DressUp_C_2147482247
+blocked surrender on Willie_BP_DressUp_C_2147482247
+blocked surrender on Willie_BP_DressUp_C_2147482247
+config reloaded: NoGiveUp=1 Fearless=1 NoRetreat=0 DeathFade=0 DeathScreen=0 HideGiveUpWidget=0 RestoreInput=1 
+v3 loaded
+hooked Willie_BP:ReceiveTick (per-frame fix)
+hooked Willie_BP:Death
+blocked surrender on Willie_BP_DressUp_C_2147482451
+blocked surrender on Willie_BP_DressUp_C_2147482451
+blocked surrender on Willie_BP_DressUp_C_2147482451
+blocked surrender on Willie_BP_DressUp_C_2147482451
+blocked surrender on Willie_BP_DressUp_C_2147482451
+blocked surrender on Willie_BP_C_2147482228
+blocked surrender on Willie_BP_C_2147482228
+blocked surrender on Willie_BP_C_2147482073
+hiding widget: UI_Lose_C
+hiding widget: UI_FadeOut_C
+hiding widget: UI_Lose_C
+hiding widget: UI_FadeOut_C
+hiding widget: UI_Lose_C
+hiding widget: UI_FadeOut_C
+hiding widget: UI_Lose_C
+blocked surrender on Willie_BP_C_2147481741
+hiding widget: UI_FadeOut_C
+blocked surrender on Willie_BP_C_2147481538
+blocked surrender on Willie_BP_C_2147481538
+blocked surrender on Willie_BP_C_2147481221
+blocked surrender on Willie_BP_C_2147481189
+blocked surrender on Willie_BP_C_2147480756
+blocked surrender on Willie_BP_C_2147480756
+hiding widget: UI_DED_C
+player Death -> window open
+hiding widget: UI_DED_C
+hiding widget: UI_FadeOut_C
+hiding widget: UI_DED_C
+player Death -> window open
+hiding widget: UI_FadeOut_C
+hiding widget: UI_FadeOut_C
+hiding widget: UI_Lose_C
+hiding widget: UI_FadeOut_C
+hiding widget: UI_Lose_C
+hiding widget: UI_FadeOut_C
+hiding widget: UI_DED_C
+hiding widget: UI_DED_C
+hiding widget: UI_Lose_C
+hiding widget: UI_FadeOut_C
+hiding widget: UI_FadeOut_C
+hiding widget: UI_Lose_C
+hiding widget: UI_FadeOut_C
+hiding widget: UI_Lose_C
+hiding widget: UI_FadeOut_C
+hiding widget: UI_Lose_C
+hiding widget: UI_FadeOut_C
+hiding widget: UI_FadeOut_C
+hiding widget: UI_Lose_C
+hiding widget: UI_FadeOut_C
+config reloaded: NoGiveUp=1 Fearless=1 NoRetreat=0 DeathFade=0 DeathScreen=0 HideGiveUpWidget=0 RestoreInput=1 
+v3 loaded
+hooked Willie_BP:ReceiveTick (per-frame fix)
+hooked Willie_BP:Death
+config reloaded: NoGiveUp=1 Fearless=1 NoRetreat=0 DeathFade=0 DeathScreen=0 HideGiveUpWidget=0 RestoreInput=1 
+v3 loaded
+hooked Willie_BP:ReceiveTick (per-frame fix)
+hooked Willie_BP:Death
+blocked surrender on Willie_BP_DressUp_C_2147482451
+blocked surrender on Willie_BP_DressUp_C_2147482451
+blocked surrender on Willie_BP_DressUp_C_2147482451
+blocked surrender on Willie_BP_C_2147482232
+blocked surrender on Willie_BP_C_2147481965
+blocked surrender on Willie_BP_C_2147481965
+blocked surrender on Willie_BP_C_2147481965
+blocked surrender on Willie_BP_C_2147481965
+blocked surrender on Willie_BP_C_2147481965
+blocked surrender on Willie_BP_C_2147481763
+blocked surrender on Willie_BP_C_2147481763
+blocked surrender on Willie_BP_C_2147481365
+blocked surrender on Willie_BP_C_2147481375
+blocked surrender on Willie_BP_C_2147481375
+blocked surrender on Willie_BP_C_2147481365
+hiding widget: UI_DED_C
+player Death -> window open
+config reloaded: NoGiveUp=1 Fearless=1 NoRetreat=0 DeathFade=0 DeathScreen=0 HideGiveUpWidget=0 RestoreInput=1 
+v3 loaded
+hooked Willie_BP:ReceiveTick (per-frame fix)
+hooked Willie_BP:Death
+blocked surrender on Willie_BP_DressUp_C_2147482451
+blocked surrender on Willie_BP_DressUp_C_2147482451
+blocked surrender on Willie_BP_C_2147481812
+blocked surrender on Willie_BP_C_2147481495
+blocked surrender on Willie_BP_C_2147480679
+blocked surrender on Willie_BP_C_2147480516
+blocked surrender on Willie_BP_C_2147480516
+blocked surrender on Willie_BP_Boss_1_C_2147480051
+blocked surrender on Willie_BP_C_2147479943
+blocked surrender on Willie_BP_C_2147479535
+hiding widget: UI_DED_C
+config reloaded: NoGiveUp=1 Fearless=1 NoRetreat=0 DeathFade=0 DeathScreen=0 HideGiveUpWidget=0 RestoreInput=1 
+v3 loaded
+hooked Willie_BP:ReceiveTick (per-frame fix)
+hooked Willie_BP:Death
+blocked surrender on Willie_BP_DressUp_C_2147482451
+blocked surrender on Willie_BP_DressUp_C_2147482451
+blocked surrender on Willie_BP_DressUp_C_2147482451
+DeathFade (darkening allowed) = true
+blocked surrender on Willie_BP_DressUp_C_2147481807
+blocked surrender on Willie_BP_DressUp_C_2147481807
+blocked surrender on Willie_BP_DressUp_C_2147481807
+config reloaded: NoGiveUp=1 Fearless=1 NoRetreat=0 DeathFade=1 DeathScreen=0 HideGiveUpWidget=0 RestoreInput=1 
+v3 loaded
+config reloaded: NoGiveUp=1 Fearless=1 NoRetreat=0 DeathFade=1 DeathScreen=0 HideGiveUpWidget=0 RestoreInput=1 
+v3 loaded
+hooked Willie_BP:ReceiveTick (per-frame fix)
+hooked Willie_BP:Death
+blocked surrender on Willie_BP_DressUp_C_2147482451
+blocked surrender on Willie_BP_DressUp_C_2147482451
+blocked surrender on Willie_BP_DressUp_C_2147482451
+config reloaded: NoGiveUp=1 Fearless=1 NoRetreat=0 DeathFade=1 DeathScreen=0 HideGiveUpWidget=0 RestoreInput=1 
+v3 loaded
+hooked Willie_BP:ReceiveTick (per-frame fix)
+hooked Willie_BP:Death
+blocked surrender on Willie_BP_DressUp_C_2147482451
+blocked surrender on Willie_BP_DressUp_C_2147482451
+blocked surrender on Willie_BP_DressUp_C_2147482451
+config reloaded: NoGiveUp=1 Fearless=1 NoRetreat=0 DeathFade=1 DeathScreen=0 HideGiveUpWidget=0 RestoreInput=1 
+v3 loaded
+hooked Willie_BP:ReceiveTick (per-frame fix)
+hooked Willie_BP:Death
+blocked surrender on Willie_BP_DressUp_C_2147482451
+blocked surrender on Willie_BP_DressUp_C_2147482451
+blocked surrender on Willie_BP_DressUp_C_2147482451
+blocked surrender on Willie_BP_DressUp_C_2147482259
+blocked surrender on Willie_BP_DressUp_C_2147482259
+blocked surrender on Willie_BP_DressUp_C_2147482259
+config reloaded: NoGiveUp=1 Fearless=1 NoRetreat=0 DeathFade=1 DeathScreen=0 HideGiveUpWidget=0 RestoreInput=1 
+v3 loaded
+hooked Willie_BP:ReceiveTick (per-frame fix)
+hooked Willie_BP:Death
+blocked surrender on Willie_BP_DressUp_C_2147482451
+blocked surrender on Willie_BP_DressUp_C_2147482451
+blocked surrender on Willie_BP_DressUp_C_2147482451
+DeathScreen (KO/dead screens allowed) = true
+DeathFade (darkening allowed) = false
+DeathFade (darkening allowed) = true
+DeathFade (darkening allowed) = false
+DeathFade (darkening allowed) = true
+DeathFade (darkening allowed) = false
+DeathFade (darkening allowed) = true
+DeathFade (darkening allowed) = false
+DeathFade (darkening allowed) = true
+DeathFade (darkening allowed) = false
+DeathFade (darkening allowed) = true
+DeathFade (darkening allowed) = false
+DeathScreen (KO/dead screens allowed) = false
+DeathScreen (KO/dead screens allowed) = true
+DeathFade (darkening allowed) = true
+DeathFade (darkening allowed) = false
+DeathScreen (KO/dead screens allowed) = false
+DeathFade (darkening allowed) = true
+DeathScreen (KO/dead screens allowed) = true
+DeathFade (darkening allowed) = false
+DeathFade (darkening allowed) = true
+DeathFade (darkening allowed) = false
+DeathFade (darkening allowed) = true
+DeathFade (darkening allowed) = false
+DeathFade (darkening allowed) = true
+DeathFade (darkening allowed) = false
+DeathFade (darkening allowed) = true
+DeathFade (darkening allowed) = false
+DeathFade (darkening allowed) = true
+DeathFade (darkening allowed) = false
+DeathFade (darkening allowed) = true
+DeathFade (darkening allowed) = false
+DeathFade (darkening allowed) = true
+blocked surrender on Willie_BP_DressUp_C_2147481645
+blocked surrender on Willie_BP_DressUp_C_2147481645
+blocked surrender on Willie_BP_DressUp_C_2147481645
+config reloaded: NoGiveUp=1 Fearless=1 NoRetreat=0 DeathFade=1 DeathScreen=1 HideGiveUpWidget=0 RestoreInput=1 
+v3 loaded
+hooked Willie_BP:ReceiveTick (per-frame fix)
+hooked Willie_BP:Death
+blocked surrender on Willie_BP_DressUp_C_2147482451
+blocked surrender on Willie_BP_DressUp_C_2147482451
+blocked surrender on Willie_BP_DressUp_C_2147482451
+DeathFade (darkening allowed) = false

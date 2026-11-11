@@ -1,0 +1,19 @@
+namespace ArmorSlots_Enum {
+    enum Type {
+        NewEnumerator0 = 0,
+        NewEnumerator5 = 1,
+        NewEnumerator11 = 2,
+        NewEnumerator1 = 3,
+        NewEnumerator4 = 4,
+        NewEnumerator7 = 5,
+        NewEnumerator6 = 6,
+        NewEnumerator9 = 7,
+        NewEnumerator10 = 8,
+        NewEnumerator2 = 9,
+        NewEnumerator8 = 10,
+        NewEnumerator12 = 11,
+        NewEnumerator3 = 12,
+        ArmorSlots_MAX = 13,
+    };
+}
+

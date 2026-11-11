@@ -1,0 +1,8 @@
+#ifndef UE4SS_SDK_Modular_Weapon_Polearm_Haft_High_Tier_Long_Gold_HPP
+#define UE4SS_SDK_Modular_Weapon_Polearm_Haft_High_Tier_Long_Gold_HPP
+
+class AModular_Weapon_Polearm_Haft_High_Tier_Long_Gold_C : public AModular_Weapon_Polearm_Haft_High_Tier_Long_C
+{
+}; // Size: 0x6D8
+
+#endif

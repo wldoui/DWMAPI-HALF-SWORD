@@ -1,0 +1,8 @@
+#ifndef UE4SS_SDK_ModularWeaponBP_Hafted_Mid_Tier_Long_HPP
+#define UE4SS_SDK_ModularWeaponBP_Hafted_Mid_Tier_Long_HPP
+
+class AModularWeaponBP_Hafted_Mid_Tier_Long_C : public AModularWeaponBP_C
+{
+}; // Size: 0xB48
+
+#endif

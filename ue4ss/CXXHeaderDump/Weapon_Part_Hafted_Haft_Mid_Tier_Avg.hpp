@@ -1,0 +1,8 @@
+#ifndef UE4SS_SDK_Weapon_Part_Hafted_Haft_Mid_Tier_Avg_HPP
+#define UE4SS_SDK_Weapon_Part_Hafted_Haft_Mid_Tier_Avg_HPP
+
+class AWeapon_Part_Hafted_Haft_Mid_Tier_Avg_C : public AModular_Weapon_Hafted_Haft_Master_C
+{
+}; // Size: 0x6CA
+
+#endif
